@@ -1,0 +1,8 @@
+path: D:/dawei/tennis-project/racket-data/merged/
+train: images/train
+val: images/val
+kpt_shape: 
+- 2
+- 3
+names:
+  0: racket

@@ -1,0 +1,9 @@
+path: D:/dawei/tennis-project/racket-data/clip01/
+train: Train.txt
+val: images/val
+kpt_shape:
+- 2
+- 3
+names:
+  0: Racket
+

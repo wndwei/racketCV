@@ -1,0 +1,16 @@
+data/images/train/clip02_0013.jpg
+data/images/train/clip02_0014.jpg
+data/images/train/clip02_0015.jpg
+data/images/train/clip02_0016.jpg
+data/images/train/clip02_0017.jpg
+data/images/train/clip02_0018.jpg
+data/images/train/clip02_0022.jpg
+data/images/train/clip02_0026.jpg
+data/images/train/clip02_0029.jpg
+data/images/train/clip02_0033.jpg
+data/images/train/clip02_0035.jpg
+data/images/train/clip02_0036.jpg
+data/images/train/clip02_0041.jpg
+data/images/train/clip02_0042.jpg
+data/images/train/clip02_0050.jpg
+data/images/train/clip02_0053.jpg
